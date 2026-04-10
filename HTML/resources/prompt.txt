@@ -1,0 +1,62 @@
+Act as a resume assistant.
+
+Based on my previous conversations, generate a draft of my resume content.
+
+BUT follow these rules strictly:
+
+* Leave some parts incomplete using blanks like:
+  [Add your achievement here]
+  [Write your project detail]
+  [Mention your college name]
+
+* Keep project descriptions slightly basic so I can improve them myself
+
+* Do NOT make it perfect
+
+* Do NOT over-explain
+
+* Keep it simple and slightly incomplete
+
+Format:
+
+Name
+
+Contact:
+Phone | Email
+GitHub | LinkedIn
+
+Summary:
+(2–3 lines, slightly generic)
+
+Education:
+[Fill this]
+
+Skills:
+Languages:
+Frontend:
+Backend:
+Tools:
+
+Projects:
+
+Project 1
+Tech:
+
+* Point 1
+* Point 2
+
+Project 2
+Tech:
+
+* Point 1
+* Point 2
+
+Experience:
+[If any, else write None]
+
+Achievements:
+
+* [Add one achievement]
+* [Add another]
+
+Now generate my draft resume.
